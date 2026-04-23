@@ -1,0 +1,17 @@
+[
+    {
+        "nome": "José",
+        "idade": 15,
+        "personalidade": "Chato"
+    },
+    {
+        "nome": "Isaque",
+        "idade": 14,
+        "personalidade": "Inteligente"
+    },
+    {
+        "nome": "Dillan",
+        "idade": 16,
+        "personalidade": "Aurudo"
+    }
+]
